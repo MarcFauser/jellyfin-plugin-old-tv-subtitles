@@ -1,0 +1,21 @@
+[
+  {
+    "guid": "96d070be-7da2-413c-b153-e74ac1e69b7b",
+    "name": "Old TV Subtitles",
+    "overview": "Styled subtitles (ASS/SSA) for TVs that are too old for them.",
+    "description": "On TVs from before 2020, for example LG with webOS 3 or 4, Jellyfin often stops while it plays styled subtitles (ASS/SSA), mostly after seeking. With this plugin the server draws them and the TV only shows small pictures, with fonts, colors and positions as they should be. Other old browsers get plain text. Nothing changes for any other device. Installed means on.",
+    "owner": "Marc Fauser",
+    "category": "Subtitles",
+    "imageUrl": "https://raw.githubusercontent.com/MarcFauser/jellyfin-plugin-old-tv-subtitles/main/logo.svg",
+    "versions": [
+      {
+        "version": "12.0.1.0",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/MarcFauser/jellyfin-plugin-old-tv-subtitles/releases/download/v12.0.1.0/Jellyfin.Plugin.OldTVSubtitles_12.0.1.0.zip",
+        "checksum": "babd85fd81965f5f06cbb5f6a6460bee",
+        "changelog": "First version. Styled subtitles (ASS/SSA) on LG TVs with webOS 1 to 4 as small pictures drawn by the server, and as plain text on other browsers before Chrome 57.",
+        "timestamp": "2026-12-29T20:52:06Z"
+      }
+    ]
+  }
+]
