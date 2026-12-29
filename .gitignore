@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+
+# Packaged plugin artifact, built rather than versioned
+dist/
+
+# What a crash while writing manifest.json can leave behind
+manifest.json.tmp
+
+# Scratch/working dir: Jellyfin sources, exports from the server, the local test server
+tmp/
+
+# IDE / user-specific
+*.user
+.vs/
+.idea/

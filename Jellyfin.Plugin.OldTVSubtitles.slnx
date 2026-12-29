@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/tests/">
+    <Project Path="tests/Jellyfin.Plugin.OldTVSubtitles.Tests/Jellyfin.Plugin.OldTVSubtitles.Tests.csproj" />
+  </Folder>
+  <Project Path="Jellyfin.Plugin.OldTVSubtitles/Jellyfin.Plugin.OldTVSubtitles.csproj" />
+</Solution>

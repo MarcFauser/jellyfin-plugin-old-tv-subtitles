@@ -1,0 +1,30 @@
+#!/bin/sh
+# Two checks on what is about to be committed, both read from the index:
+#   1. plugin source changed -> CHANGELOG.md has to be part of the commit
+#   2. the version in the project file equals the newest version in CHANGELOG.md
+
+staged=$(git diff --cached --name-only)
+project='Jellyfin.Plugin.OldTVSubtitles/Jellyfin.Plugin.OldTVSubtitles.csproj'
+
+if echo "$staged" | grep -E '^Jellyfin\.Plugin\.OldTVSubtitles/.*\.(cs|csproj|js)$' >/dev/null; then
+    if ! echo "$staged" | grep '^CHANGELOG\.md$' >/dev/null; then
+        echo "" >&2
+        echo "  ABORT: plugin source was changed but CHANGELOG.md was not." >&2
+        echo "  -> raise <Version> in $project" >&2
+        echo "  -> add the matching '## [x.y.z.w] - yyyy-MM-dd' section to CHANGELOG.md" >&2
+        echo "" >&2
+        exit 1
+    fi
+fi
+
+version=$(git show ":$project" | sed -n 's:.*<Version>\([^<]*\)</Version>.*:\1:p' | sed -n 1p)
+newest=$(git show ':CHANGELOG.md' | sed -n 's/^## \[\([0-9][0-9.]*\)\].*/\1/p' | sed -n 1p)
+
+if [ -z "$version" ] || [ "$version" != "$newest" ]; then
+    echo "" >&2
+    echo "  ABORT: the project file says version '$version', CHANGELOG.md says '$newest'." >&2
+    echo "" >&2
+    exit 1
+fi
+
+exit 0
