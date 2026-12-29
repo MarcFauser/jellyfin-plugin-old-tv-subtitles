@@ -7,6 +7,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 is the Jellyfin line the plugin is for: **12.x** for Jellyfin 12. Every commit gets a version of
 its own, except the one that adds a finished release to `manifest.json`.
 
+## [12.0.2.0] - 2026-12-29
+
+### Changed
+- README.md and HISTORY.md say how the plugin did on a real LG TV with webOS 4. The plugin does the
+  same as before.
+
 ## [12.0.1.0] - 2026-12-29
 
 First published version.

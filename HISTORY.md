@@ -97,7 +97,23 @@ All tests also ran on Debian 13 with jellyfin-ffmpeg 8.1.4. 18 safeguards were b
 at a time, and each time a test failed. One test had been useless until then: it looked at a fade in
 the one moment in which it was complete.
 
-Not tested: a real TV. Only that can show whether the pictures come fast enough there.
+### On a real TV
+
+The same evening on an LG TV with webOS 4 (Chrome 53.0.2785.34), over the internet, for 23 minutes: 28
+videos started, 24 of them with styled subtitles, with jumps in between. Read in the logs of the
+servers:
+
+- The app did not restart. In the 27 hours before, it had started 44 times, 15 times out of a
+  running video. Some of these may have been work on an app for the TV. The log does not tell.
+- 256 pictures were sent, none failed. They had 8.5 KB on average and 39 KB at most, and took the
+  server 1 ms each.
+- Drawing took 0.4 to 2.0 s for tracks that only translate signs, and 3.6 to 6.6 s for full ones.
+- The TV asks for the list 4 to 8 s after it asked for the video, also when nothing has to be drawn.
+  So the drawing of a track with signs is hardly noticed.
+- Signs, frames and colors looked right in photos of the screen.
+
+One episode started without subtitles several times. That was not the plugin: Jellyfin remembers for
+every user and video that the subtitles were switched off, and tells the TV so.
 
 ### Is there already something like it?
 

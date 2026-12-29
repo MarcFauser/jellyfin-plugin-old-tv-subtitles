@@ -25,9 +25,9 @@ subtitle display, which knows only text.
 
 ## What to know
 
-- **The first time takes a few seconds.** An episode is drawn when a TV asks for its subtitles, in 3
-  to 7 seconds on four processor cores. The video plays meanwhile. After that the pictures are there
-  at once.
+- **The first time takes a few seconds.** An episode is drawn when a TV asks for its subtitles: in 1
+  to 2 seconds when they only translate signs, in 3 to 7 seconds when they contain everything that is
+  said. The video plays meanwhile. After that the pictures are there at once.
 - **Moving signs move in steps**, four times a second. Fades are left out. Everything that stands
   still is exact.
 - **When drawing fails**, or takes longer than 30 seconds, the TV gets plain text. The reason is in
@@ -60,7 +60,8 @@ HISTORY.md has the reasons and the measurements.
 
 ## Requirements
 
-Jellyfin 12.0 or later. Built against 12.0.0, tested with 12.4 on Windows and Debian 13.
+Jellyfin 12.0 or later. Built against 12.0.0, tested with 12.4 on Windows and Debian 13, and on an LG
+TV with webOS 4.
 
 Drawing needs the ffmpeg that every Jellyfin server has. If Jellyfin is set to another one, for
 example a stand-in that sends the work to another machine, the plugin still uses the packaged one
