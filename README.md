@@ -68,7 +68,14 @@ when it finds it.
 
 ## Installing
 
-Not published yet. `build.ps1` makes a ZIP file that Jellyfin can install from a repository.
+1. In the dashboard, open **Plugins > Manage Repositories** and add this URL:
+
+   ```
+   https://raw.githubusercontent.com/MarcFauser/jellyfin-plugin-old-tv-subtitles/main/manifest.json
+   ```
+
+2. Install "Old TV Subtitles" from the plugin list.
+3. Restart Jellyfin. On the TV, start the video again.
 
 ### Checking it
 
@@ -76,6 +83,11 @@ Not published yet. `build.ps1` makes a ZIP file that Jellyfin can install from a
 |---|---|
 | `GET /Plugins` (administrator) | "Old TV Subtitles", status `Active` |
 | The server's log after an old LG has started a video with ASS subtitles | `1 styled subtitle(s) are sent as Pictures to "Mozilla/5.0 (Web0S; ...` and then `Drew the subtitles of ...` |
+
+### Updating
+
+The server does not update the plugin by itself (`autoUpdate` is off). A new version appears in the
+plugin list and is installed there by hand, followed by a restart.
 
 ### Removing
 
@@ -102,3 +114,10 @@ dotnet test --solution Jellyfin.Plugin.OldTVSubtitles.slnx
 ```
 
 After cloning, run `.\install-git-hooks.ps1` once.
+
+`.\build.ps1 -Changelog '...' -Publish` creates the GitHub release, downloads it again to compare
+it, and then adds the version to `manifest.json`, the file behind the repository URL.
+
+## License
+
+[AGPL-3.0](LICENSE)

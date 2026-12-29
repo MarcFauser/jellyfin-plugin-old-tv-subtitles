@@ -38,8 +38,8 @@ internal sealed class PictureDrawer(IMediaEncoder encoder)
     private const int MostPerRun = 300;
 
     /// <summary>
-    /// How much is read at once. Windows sets aside as much memory as is asked for, each time, and asking
-    /// for whole pictures took four times as long.
+    /// How much is read at once. Asking Windows for whole pictures of 16 MB took four times as long, up
+    /// to 1 MB there was no difference.
     /// </summary>
     private const int ReadSize = 32 * 1024;
 

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t d">
+  <title id="t">Old TV Subtitles</title>
+  <desc id="d">A TV with an antenna that shows two lines of subtitles and a tilted orange sign.</desc>
+  <rect width="256" height="256" rx="56" fill="#0E1116"/>
+  <path d="M92 26 L128 62 L164 26" fill="none" stroke="#00A4DC" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="35" y="65" width="186" height="136" rx="22" fill="none" stroke="#00A4DC" stroke-width="12"/>
+  <path d="M84 224 H172" fill="none" stroke="#00A4DC" stroke-width="12" stroke-linecap="round"/>
+  <rect x="118" y="88" width="76" height="26" rx="8" fill="#C65D00" transform="rotate(-9 156 101)"/>
+  <path d="M68 146 H188 M92 172 H164" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+</svg>

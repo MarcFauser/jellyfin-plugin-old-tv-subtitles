@@ -53,7 +53,7 @@ two songs where every letter is a blurred line of its own.
 - **One ZIP file per track in the cache.** Jellyfin's cleanup deletes files one by one after 30 days
   and could take half of a track.
 
-Three things ffmpeg does that are easy to miss:
+Three things that are easy to miss:
 
 - **Drawing on a transparent background gives the wrong opacity.** Something half transparent comes
   out with a quarter. Everything is therefore drawn twice, on black and on white, and the difference
@@ -61,8 +61,8 @@ Three things ffmpeg does that are easy to miss:
 - **Drawing on RGB pictures gives the wrong colors.** ffmpeg 8 and 9 then use the range of a video, so
   white becomes 235 instead of 255. Drawing in YUV and converting afterwards is right in 8.0, 8.1 and
   9.0.
-- **Reading whole pictures from a pipe is slow on Windows.** It sets aside as much memory as is asked
-  for, each time: 52 ms for a picture in one piece, 12 ms in pieces of 32 KB.
+- **Reading whole pictures from its pipe is slow on Windows:** 52 ms for a picture of 16 MB in one
+  piece, 12 ms in pieces of 32 KB. This one is not ffmpeg's doing.
 
 ### On the page
 

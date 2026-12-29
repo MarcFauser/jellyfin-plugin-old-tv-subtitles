@@ -7,6 +7,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 is the Jellyfin line the plugin is for: **12.x** for Jellyfin 12. Every commit gets a version of
 its own, except the one that adds a finished release to `manifest.json`.
 
+## [12.0.1.0] - 2026-12-29
+
+First published version.
+
+### Added
+- The license (AGPL-3.0), a logo for the plugin list, and how to install and update in README.md.
+
+### Changed
+- Two explanations in the source and in HISTORY.md say what was measured, not why. The plugin does
+  the same as before.
+
 ## [12.0.0.0] - 2026-12-29
 
 ### Added

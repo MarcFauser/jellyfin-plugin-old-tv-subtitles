@@ -5,7 +5,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <!-- The major version is the Jellyfin line, as in the sibling plugins. build.ps1 and the
          pre-commit hook both check that CHANGELOG.md names the same version. -->
-    <Version>12.0.0.0</Version>
+    <Version>12.0.1.0</Version>
     <RootNamespace>Jellyfin.Plugin.OldTVSubtitles</RootNamespace>
     <Nullable>enable</Nullable>
     <ImplicitUsings>false</ImplicitUsings>
